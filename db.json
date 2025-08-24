@@ -1,0 +1,28 @@
+{
+  "mobiles": [
+    {
+      "id": "1",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "price": 1200
+    },
+    {
+      "id": "2",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "price": 1000
+    },
+    {
+      "id": "3",
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "price": 800
+    },
+    {
+      "id": "682d",
+      "brand": "iqoo",
+      "model": "e",
+      "price": "-2"
+    }
+  ]
+}
